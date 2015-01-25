@@ -1,0 +1,1 @@
+From the controller, you can access some helpers fonctions. For exemple _isPOST()_ check if the HTTP request is a POST one. Check all the availables methods in /_engine/engine_Helpers.class.php_
